@@ -1,0 +1,27 @@
+{
+  "name": "ai-frontend-interview-book",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@10.29.2",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "@braintree/sanitize-url": "7.1.2",
+    "@types/node": "^20.19.0",
+    "cytoscape": "3.33.3",
+    "cytoscape-cose-bilkent": "4.1.0",
+    "dayjs": "1.11.20",
+    "debug": "4.4.3",
+    "mermaid": "^11.16.0",
+    "typescript": "7.0.2",
+    "vitepress": "1.6.4",
+    "vitepress-plugin-mermaid": "2.0.17"
+  }
+}

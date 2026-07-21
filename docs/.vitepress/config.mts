@@ -21,7 +21,9 @@ const projectItems = [
   { text: '数智警务工作台', link: '/project/digital-police-workbench/' },
   { text: 'AI 博客', link: '/project/ai-blog/' },
   { text: '可配置 AI 对话流', link: '/project/configurable-chat-flow/' },
-  { text: '项目面试题库', link: '/project/interview-question-bank' }
+  { text: '项目面试题库', link: '/project/interview-question-bank' },
+  { text: '94 题优先级地图', link: '/project/question-priority-map' },
+  { text: '13 道核心答案卡', link: '/project/core-answer-cards' }
 ]
 
 export default withMermaid(

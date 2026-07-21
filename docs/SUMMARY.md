@@ -24,6 +24,8 @@
 - [AI 博客](./project/ai-blog/index.md)
 - [可配置 AI 对话流](./project/configurable-chat-flow/index.md)
 - [项目面试题库](./project/interview-question-bank.md)
+- [94 题优先级与面试轮次地图](./project/question-priority-map.md)
+- [13 道核心题高分答案卡](./project/core-answer-cards.md)
 
 ## 专题卷
 

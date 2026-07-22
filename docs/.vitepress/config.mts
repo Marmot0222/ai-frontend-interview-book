@@ -24,7 +24,10 @@ const projectItems = [
       { text: '项目导航', link: '/project/police-agent-platform/' },
       { text: '项目概览', link: '/project/police-agent-platform/project-overview' },
       { text: 'Vue 2 流式对话', link: '/project/police-agent-platform/vue2-streaming-chat' },
-      { text: 'RAG 知识库', link: '/project/police-agent-platform/rag-knowledge-base' }
+      { text: 'RAG 知识库', link: '/project/police-agent-platform/rag-knowledge-base' },
+      { text: 'MCP 与 A2A', link: '/project/police-agent-platform/mcp-a2a-agent-integration' },
+      { text: '异构消息渲染', link: '/project/police-agent-platform/heterogeneous-message-rendering' },
+      { text: 'Vue 2 渐进重构', link: '/project/police-agent-platform/vue2-progressive-refactoring' }
     ]
   },
   { text: '数智警务工作台', link: '/project/digital-police-workbench/' },

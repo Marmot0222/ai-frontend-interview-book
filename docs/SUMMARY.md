@@ -19,7 +19,11 @@
   - [知识图谱可视化](./project/government-ai-assistant/knowledge-graph.md)
   - [React 与 Next.js 项目实践](./project/government-ai-assistant/react-nextjs.md)
   - [Monorepo 实践](./project/government-ai-assistant/monorepo.md)
-- [警务智能体平台](./project/police-agent-platform/index.md)
+- 警务智能体平台
+  - [项目导航](./project/police-agent-platform/index.md)
+  - [项目概览与面试表达](./project/police-agent-platform/project-overview.md)
+  - [Vue 2 多形态流式对话](./project/police-agent-platform/vue2-streaming-chat.md)
+  - [RAG 知识库前端设计](./project/police-agent-platform/rag-knowledge-base.md)
 - [数智警务工作台](./project/digital-police-workbench/index.md)
 - [AI 博客](./project/ai-blog/index.md)
 - [可配置 AI 对话流](./project/configurable-chat-flow/index.md)

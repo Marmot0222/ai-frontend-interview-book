@@ -30,7 +30,7 @@ AI 前端岗位既考察传统前端基本功，也会继续追问流式协议�
 
 | 卷 | 主题 | 当前状态 |
 | --- | --- | --- |
-| 第一卷 | 项目深挖与面试表达 | 进行中：政务 AI 首批文章与警务智能体专题已完成 |
+| 第一卷 | 项目深挖与面试表达 | 进行中：政务 AI、警务智能体与数智工作台首批专题已完成 |
 | 第二卷 | AI 应用开发 | 已建立知识地图 |
 | 第三～四卷 | Vue、React | 已建立知识地图 |
 | 第五卷 | JavaScript、TypeScript | 已建立知识地图 |
@@ -92,7 +92,7 @@ CHANGELOG.md       开发记录
 
 ## 路线图与贡献
 
-近期优先完成第一卷的警务智能体、数智警务工作台与个人项目，再进入 AI 应用核心知识。欢迎通过 Issue 或 Pull Request 贡献。提交前请阅读 [CONTRIBUTING.md](CONTRIBUTING.md)，并运行 `pnpm docs:build`。
+近期优先完成第一卷的 AI 博客与可配置 AI 对话流，再进入 AI 应用核心知识。欢迎通过 Issue 或 Pull Request 贡献。提交前请阅读 [CONTRIBUTING.md](CONTRIBUTING.md)，并运行 `pnpm docs:build`。
 
 ## 许可证
 

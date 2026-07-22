@@ -27,7 +27,11 @@
   - [MCP 与 A2A 智能体接入](./project/police-agent-platform/mcp-a2a-agent-integration.md)
   - [AI 异构消息渲染](./project/police-agent-platform/heterogeneous-message-rendering.md)
   - [Vue 2 渐进式重构](./project/police-agent-platform/vue2-progressive-refactoring.md)
-- [数智警务工作台](./project/digital-police-workbench/index.md)
+- 数智警务工作台
+  - [项目导航](./project/digital-police-workbench/index.md)
+  - [项目概览与面试表达](./project/digital-police-workbench/project-overview.md)
+  - [可配置工作台](./project/digital-police-workbench/configurable-workbench.md)
+  - [动态权限与前端安全边界](./project/digital-police-workbench/permission-and-security.md)
 - [AI 博客](./project/ai-blog/index.md)
 - [可配置 AI 对话流](./project/configurable-chat-flow/index.md)
 - [项目面试题库](./project/interview-question-bank.md)

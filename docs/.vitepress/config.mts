@@ -30,7 +30,16 @@ const projectItems = [
       { text: 'Vue 2 渐进重构', link: '/project/police-agent-platform/vue2-progressive-refactoring' }
     ]
   },
-  { text: '数智警务工作台', link: '/project/digital-police-workbench/' },
+  {
+    text: '数智警务工作台',
+    collapsed: false,
+    items: [
+      { text: '项目导航', link: '/project/digital-police-workbench/' },
+      { text: '项目概览', link: '/project/digital-police-workbench/project-overview' },
+      { text: '可配置工作台', link: '/project/digital-police-workbench/configurable-workbench' },
+      { text: '动态权限与安全边界', link: '/project/digital-police-workbench/permission-and-security' }
+    ]
+  },
   { text: 'AI 博客', link: '/project/ai-blog/' },
   { text: '可配置 AI 对话流', link: '/project/configurable-chat-flow/' },
   { text: '项目面试题库', link: '/project/interview-question-bank' },

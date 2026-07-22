@@ -17,7 +17,16 @@ const projectItems = [
       { text: 'Monorepo 实践', link: '/project/government-ai-assistant/monorepo' }
     ]
   },
-  { text: '警务智能体平台', link: '/project/police-agent-platform/' },
+  {
+    text: '警务智能体平台',
+    collapsed: false,
+    items: [
+      { text: '项目导航', link: '/project/police-agent-platform/' },
+      { text: '项目概览', link: '/project/police-agent-platform/project-overview' },
+      { text: 'Vue 2 流式对话', link: '/project/police-agent-platform/vue2-streaming-chat' },
+      { text: 'RAG 知识库', link: '/project/police-agent-platform/rag-knowledge-base' }
+    ]
+  },
   { text: '数智警务工作台', link: '/project/digital-police-workbench/' },
   { text: 'AI 博客', link: '/project/ai-blog/' },
   { text: '可配置 AI 对话流', link: '/project/configurable-chat-flow/' },
